@@ -1,0 +1,59 @@
+.ysb-hidden {
+  display: none !important;
+}
+
+.ysb-block-screen {
+  align-items: center;
+  background: #0f1115;
+  color: #f8fafc;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  inset: 0;
+  justify-content: center;
+  padding: 24px;
+  position: fixed;
+  text-align: center;
+  z-index: 2147483647;
+}
+
+.ysb-block-screen__panel {
+  max-width: 440px;
+}
+
+.ysb-block-screen__title {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.ysb-block-screen__body {
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.ysb-block-screen__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.ysb-block-screen__button {
+  background: #f8fafc;
+  border: 0;
+  border-radius: 6px;
+  color: #111827;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 40px;
+  padding: 0 14px;
+}
+
+.ysb-block-screen__button--secondary {
+  background: #1f2937;
+  color: #f8fafc;
+}

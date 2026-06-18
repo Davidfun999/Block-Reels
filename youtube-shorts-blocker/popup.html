@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Short Video Blocker</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="mark" aria-hidden="true">S</div>
+        <div>
+          <h1>Short Video Blocker</h1>
+          <p>Desktop web focus controls</p>
+        </div>
+      </header>
+
+      <section class="controls" aria-label="Controls">
+        <label class="toggle">
+          <span>
+            <strong>Extension</strong>
+            <small>Turn every rule on or off</small>
+          </span>
+          <input type="checkbox" id="enabled">
+        </label>
+      </section>
+
+      <section class="group" aria-label="YouTube controls">
+        <h2>YouTube</h2>
+        <div class="controls">
+          <label class="toggle">
+            <span>
+              <strong>YouTube rules</strong>
+              <small>Enable Shorts blocking on YouTube</small>
+            </span>
+            <input type="checkbox" id="youtubeEnabled">
+          </label>
+
+          <label class="toggle">
+            <span>
+              <strong>Hide Shorts</strong>
+              <small>Remove shelves, tiles, and nav links</small>
+            </span>
+            <input type="checkbox" id="hideShorts">
+          </label>
+
+          <label class="toggle">
+            <span>
+              <strong>Block Shorts pages</strong>
+              <small>Stop direct /shorts/ links</small>
+            </span>
+            <input type="checkbox" id="redirectShorts">
+          </label>
+
+          <label class="toggle">
+            <span>
+              <strong>Stop scrolling</strong>
+              <small>Keep the Shorts reel from expanding</small>
+            </span>
+            <input type="checkbox" id="stopShortsScroll">
+          </label>
+        </div>
+
+        <div class="mode" aria-label="YouTube redirect mode">
+          <label for="redirectMode">When a YouTube Short opens</label>
+          <select id="redirectMode">
+            <option value="home">Go to YouTube home</option>
+            <option value="subscriptions">Go to subscriptions</option>
+            <option value="watch">Open regular player</option>
+            <option value="block">Show block screen</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="group" aria-label="Facebook controls">
+        <h2>Facebook</h2>
+        <div class="controls">
+          <label class="toggle">
+            <span>
+              <strong>Facebook rules</strong>
+              <small>Enable Reels blocking on Facebook</small>
+            </span>
+            <input type="checkbox" id="facebookEnabled">
+          </label>
+
+          <label class="toggle">
+            <span>
+              <strong>Hide Reels</strong>
+              <small>Remove Reels cards, links, and tabs</small>
+            </span>
+            <input type="checkbox" id="hideFacebookReels">
+          </label>
+
+          <label class="toggle">
+            <span>
+              <strong>Block Reels pages</strong>
+              <small>Stop direct /reel/ and /reels/ links</small>
+            </span>
+            <input type="checkbox" id="redirectFacebookReels">
+          </label>
+        </div>
+
+        <div class="mode" aria-label="Facebook redirect mode">
+          <label for="facebookRedirectMode">When a Facebook Reel opens</label>
+          <select id="facebookRedirectMode">
+            <option value="home">Go to Facebook home</option>
+            <option value="profile">Go to profile</option>
+            <option value="block">Show block screen</option>
+          </select>
+        </div>
+      </section>
+
+      <p class="status" id="status" role="status">Ready</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
